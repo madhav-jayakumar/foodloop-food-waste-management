@@ -30,6 +30,9 @@ The existing models cover users, donor and NGO profiles, donations, requests, pi
 - No GitHub repository was created.
 - No remote was added.
 - No push was performed.
+- A project-local repository was initialized on the `main` branch.
+- Initial commit hash: `b49dea35f9f7f78c253c4ba56610b8855295a966`
+- Local commit identity was set to `FoodLoop Team <foodloop@example.invalid>`; update it to the student's real GitHub noreply identity after authentication if required.
 - The parent `C:\Users\Madhav` folder contains an unrelated empty Git repository with no commits. Git preparation will use a separate repository inside the FoodLoop project directory.
 
 ## E. Security Checks
