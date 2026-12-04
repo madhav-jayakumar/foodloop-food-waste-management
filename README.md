@@ -185,11 +185,11 @@ Main API groups include authentication, dashboard, donations, requests, matching
 
 - Project development team
 
-Nitya J 
-Madhav J
-Yuvram L
-Jayasuriya S
-Rishwanth VS
+1) Nitya J  
+2) Madhav J 
+3) Yuvram L 
+4) Jayasuriya S 
+5) Rishwanth VS 
 
 ## Future Enhancements
 
